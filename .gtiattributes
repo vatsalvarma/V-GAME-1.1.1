@@ -1,13 +1,15 @@
+# Exclude HTML from language statistics
+*.html linguist-generated
+index.html linguist-generated
+
 # Include C source files
 *.c linguist-language=C
-*.c linguist-vendored=false
-*.c linguist-generated=false
+*.c -linguist-generated
+*.c -linguist-vendored
+*.c -linguist-documentation
 
 # Include C header files
 *.h linguist-language=C
-*.h linguist-vendored=false
-*.h linguist-generated=false
-
-# Exclude HTML
-*.html linguist-generated=true
-*.html linguist-vendored=true
+*.h -linguist-generated
+*.h -linguist-vendored
+*.h -linguist-documentation
