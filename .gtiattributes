@@ -1,8 +1,0 @@
-# Force C language recognition
-*.c linguist-language=C
-*.c linguist-detectable
-
-# Make sure C files are not excluded
-*.c -linguist-generated
-*.c -linguist-vendored
-*.c -linguist-documentation
