@@ -1,9 +1,8 @@
+# Force C language recognition
 *.c linguist-language=C
-*.c linguist-detectable=true
+*.c linguist-detectable
 
-*.h linguist-language=C
-*.h linguist-detectable=true
-
-*.java linguist-detectable=false
-*.html linguist-detectable=false
-*.js linguist-detectable=false
+# Make sure C files are not excluded
+*.c -linguist-generated
+*.c -linguist-vendored
+*.c -linguist-documentation
