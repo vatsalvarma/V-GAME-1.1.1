@@ -1,10 +1,16 @@
+*.html linguist-vendored
+*.html linguist-generated
+*.html linguist-detectable=false
+*.css linguist-vendored
+*.js linguist-vendored
+*.py linguist-detectable=false
+*.java linguist-detectable=false
+
 *.c linguist-language=C
 *.c linguist-detectable=true
+*.c -linguist-generated
+*.c -linguist-vendored
+*.c -linguist-documentation
 
 *.h linguist-language=C
 *.h linguist-detectable=true
-
-*.py linguist-detectable=false
-*.java linguist-detectable=false
-*.html linguist-detectable=false
-*.js linguist-detectable=false
