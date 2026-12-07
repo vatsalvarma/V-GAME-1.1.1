@@ -1,15 +1,9 @@
-# Exclude HTML from language statistics
-*.html linguist-generated
-index.html linguist-generated
-
-# Include C source files
 *.c linguist-language=C
-*.c -linguist-generated
-*.c -linguist-vendored
-*.c -linguist-documentation
+*.c linguist-detectable=true
 
-# Include C header files
 *.h linguist-language=C
-*.h -linguist-generated
-*.h -linguist-vendored
-*.h -linguist-documentation
+*.h linguist-detectable=true
+
+*.java linguist-detectable=false
+*.html linguist-detectable=false
+*.js linguist-detectable=false
