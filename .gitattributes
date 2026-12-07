@@ -1,11 +1,10 @@
-# Exclude HTML/CSS/JS from GitHub Linguist language statistics
-*.html linguist-vendored
-*.css linguist-vendored
-*.js linguist-vendored
-
-# Ensure C files are detected as 100% C
 *.c linguist-language=C
 *.c linguist-detectable=true
-*.c -linguist-generated
-*.c -linguist-vendored
-*.c -linguist-documentation
+
+*.h linguist-language=C
+*.h linguist-detectable=true
+
+*.py linguist-detectable=false
+*.java linguist-detectable=false
+*.html linguist-detectable=false
+*.js linguist-detectable=false
