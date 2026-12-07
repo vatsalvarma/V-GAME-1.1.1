@@ -2,6 +2,11 @@
 #include "colored_text.h"
 
 int main() {
+    printf("Welcome to V-GAME!\n");
+    return 0;
+}
+
+int main() {
     printf(BLK "Black text\n" RESET);
     printf(RED "Red text\n" RESET);
     printf(GRN "Green text\n" RESET);
